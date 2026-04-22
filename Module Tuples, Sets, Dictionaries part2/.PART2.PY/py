@@ -1,0 +1,57 @@
+# Create an app English-French Dictionary. 
+ # Store a word in English and its French translation. 
+# Provide the possibility to add, delete, search, and replace data. Use a dictionary to store information.
+
+FrenchDictionary = {
+    "apple": "pomme",
+    "house": "maison",
+    "book": "livre",
+    "water": "eau",
+    "friend": "ami"
+}
+
+inputa = str(input("tell me what action you want to take: add, delete, search,replace"))
+
+if inputa == "search":
+
+    inputletter = input("type the letter you want to find its translation")
+
+    for  i, translation in FrenchDictionary.items():
+        if i == inputletter: 
+            print(f" translations of,{inputletter} to french is: {translation}")
+        
+if inputa == "add":
+    
+    inputenglet = input("type the english word you want to add" )
+    inputfrlet = input("type now the french french translation of the word")
+    FrenchDictionary[inputenglet] = inputfrlet
+
+print("your input has been added to the divtionaty")
+print(FrenchDictionary)
+
+if inputa == "delete":
+    
+    print(FrenchDictionary) 
+
+    deletelet= input("tell me which letter you want to delete")
+    
+    if deletelet in FrenchDictionary: 
+        FrenchDictionary.pop(deletelet)
+        print(f"{deletelet} removed")
+        print(FrenchDictionary)
+    else:
+        print(f"{deletelet} does not exist in the dictionaty" )            
+        
+if inputa == "replace":
+
+    replacedleter = input("write the letter you want to replace")
+    replaceletter = input(("type the english word you want to place"))
+    relacefrenclet = input("type now the french french translation of the word")
+
+    if replacedleter in FrenchDictionary:
+        FrenchDictionary.pop(replacedleter)
+        FrenchDictionary[replaceletter] = relacefrenclet
+        print(f"{replaceletter}:{relacefrenclet} added in the dictionaty" )
+    else: 
+        print(f"{replacedleter} does not exist in the dictionaty" ) 
+    

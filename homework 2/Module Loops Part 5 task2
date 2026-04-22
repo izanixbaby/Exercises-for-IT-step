@@ -1,0 +1,15 @@
+#The user types in the length of a line and a symbol to fill the line. Print a vertical line made out of the typed in symbol of the specified length.
+
+num1= int(input("type a number"))
+symbol=(input("type the sympol"))
+
+for i in range(num1):
+    print(symbol)
+    
+    
+
+
+# n = input("name")
+
+# for a in n:
+#     print(a)
